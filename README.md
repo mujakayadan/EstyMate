@@ -2,6 +2,8 @@
 
 Online numerical estimation party game for 2–6 players on separate devices.
 
+[Architecture](ARCHITECTURE.md) · [Runbook](docs/runbook.md) · [Open work](TODO.md)
+
 Host creates a room, shares a 4-character code or `/?room=CODE` link, everyone estimates the same number live, and the closest guess scores the round.
 
 ## Run locally (Windows / macOS / Linux)
